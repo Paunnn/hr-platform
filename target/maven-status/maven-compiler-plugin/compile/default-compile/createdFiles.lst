@@ -1,0 +1,7 @@
+com/intens/hr/HrPlatformApplication.class
+com/intens/hr/model/Skill.class
+com/intens/hr/controller/CandidateController.class
+com/intens/hr/model/Candidate.class
+com/intens/hr/service/CandidateService.class
+com/intens/hr/repository/SkillRepository.class
+com/intens/hr/repository/CandidateRepository.class
